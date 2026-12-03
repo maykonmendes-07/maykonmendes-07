@@ -1,9 +1,4 @@
-<div align="center">
-
-| **Maykon Mendes**<br>Desenvolvedor de Software em Belém, Pará<br><sub>Sistemas práticos, automações, aplicações web e arquitetura do modelo de dados ao deploy.</sub> | **15+**<br><sub>commits recentes em múltiplos repos</sub> | **5**<br><sub>PRs mesclados recentemente</sub> | **SaaS**<br><sub>sistemas multi-tenant e gestão</sub> |
-| :---: | :---: | :---: | :---: |
-
-</div>
+![Maykon Mendes - Desenvolvedor Full Stack](./banner.jpg.webp)
 
 <br>
 
