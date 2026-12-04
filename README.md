@@ -1,4 +1,4 @@
-![Maykon Mendes - Desenvolvedor Full Stack](./banner.jpg.webp)
+![Maykon Mendes - Desenvolvedor Full Stack](./banner.webp)
 
 <br>
 
